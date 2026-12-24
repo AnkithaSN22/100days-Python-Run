@@ -1,4 +1,3 @@
-# 100days-Python-Run
 # 100 Days of Python 🐍
 
 My journey through the 100 Days of Python challenge, one day at a time.
