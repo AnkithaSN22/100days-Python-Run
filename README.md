@@ -35,4 +35,4 @@ python day-01/main.py
 - 
 
 ## About Me
-Hi, I'm [your name], and I'm learning Python.
+Hi, I'm Ankitha S N, and I'm learning Python.
