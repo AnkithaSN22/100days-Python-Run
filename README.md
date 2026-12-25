@@ -11,8 +11,8 @@ My journey through the 100 Days of Python challenge, one day at a time.
 
 | Day | Concept | Project | Done |
 |-----|---------|---------|------|
-| 01  | Variables and input | Band Name Generator | ⬜ |
-| 02  |         |         | ⬜ |
+| 01  | Variables and input | Band Name Generator | ✅ |
+| 02  | Data types and f-strings | Tip Calculator | ✅ |
 | 03  |         |         | ⬜ |
 
 ## Folder Structure
@@ -40,6 +40,15 @@ python day-01/main.py
 - Used `len()` to count the characters in a string
 - Learned to read error messages and fix mistakes, such as missing quotes or wrong indentation
 - Built a **Band Name Generator** using a city name and a pet name
+
+### Day 2: Data Types and Operators
+- Learned strings, integers, floats and booleans
+- Used subscripting to get a character from a string
+- Checked types with `type()` and converted them with `int()`, `float()` and `str()`
+- Used math operators: `+`, `-`, `*`, `/`, `//`, `**` and `%`
+- Learned that `/` always gives a float
+- Used `round()`, `+=` and f-strings
+- Built a **Tip Calculator** that splits a bill between people
 
 ## About Me
 Hi, I'm Ankitha S N, and I'm learning Python.
