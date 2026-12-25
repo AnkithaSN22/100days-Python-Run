@@ -23,7 +23,7 @@ print(type(3.14))
 print(type(True))
 
 # Type Casting
-print(int("ghg") + int("456"))
+print(int("234") + int("456"))
 
 # assignment question
 print("number of letters in your name: " + str(len(input("what is your name\n"))))
