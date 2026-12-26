@@ -13,7 +13,7 @@ My journey through the 100 Days of Python challenge, one day at a time.
 |-----|---------|---------|------|
 | 01  | Variables and input | Band Name Generator | ✅ |
 | 02  | Data types and f-strings | Tip Calculator | ✅ |
-| 03  |         |         | ⬜ |
+| 03  | Conditionals and logical operators | Treasure Island | ✅ |
 
 ## Folder Structure
 ```
@@ -49,6 +49,14 @@ python day-01/main.py
 - Learned that `/` always gives a float
 - Used `round()`, `+=` and f-strings
 - Built a **Tip Calculator** that splits a bill between people
+
+### Day 3: Control Flow and Logical Operators
+- Used `if`, `elif` and `else` to make decisions
+- Wrote nested `if` statements
+- Combined conditions with `and` and `or`
+- Used `%` to check whether a number is odd or even
+- Built a rollercoaster ticket calculator and a pizza order program
+- Built **Treasure Island**, a text adventure game
 
 ## About Me
 Hi, I'm Ankitha S N, and I'm learning Python.
