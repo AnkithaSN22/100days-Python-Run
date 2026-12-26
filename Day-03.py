@@ -66,7 +66,7 @@ elif size == "M" or size == "m":
     if pepperoni == "N" or pepperoni == "n":
         if extra_cheese == "Y" or extra_cheese == "y":
             bill = 20 + 1
-    if pepperoni == "y" or pepperoni == "y":
+    if pepperoni == "Y" or pepperoni == "y":
         if extra_cheese == "N" or extra_cheese == "n":
             bill = 20 + 3
     if pepperoni == "N" or pepperoni == "n":
@@ -135,25 +135,30 @@ ____/______/______/______/______/_____"=.o|o_.--""___/______/______/______/____
 *******************************************************************************
 ''')
 
+print("Welcome to Treasure Island. Your mission is to find the treasure.")
+
 print("You're at a cross road. Where do you want to go?")
-cross_road = input('Type "left" or "right:" ')
+cross_road = input('Type "left" or "right": ').lower()
+
 if cross_road == "left":
     print("You cross road!")
+    print("You've come to a lake. There is an island in the middle of the lake.")
+    lake = input("Type 'wait' to wait for a boat. Type 'swim' to swim across. ").lower()
+
+    if lake == "wait":
+        print("You cross lake!")
+        print("You arrive at the island unharmed. There is a house with 3 doors.")
+        door = input("One red, one yellow and one blue. Which colour do you choose? ").lower()
+
+        if door == "red":
+            print("Burned by fire. Game Over.")
+        elif door == "yellow":
+            print("You Win!")
+        elif door == "blue":
+            print("Eaten by beasts. Game Over.")
+        else:
+            print("Game Over.")
+    else:
+        print("Attacked by trout. Game Over.")
 else:
-    print("Fall into a hole. Game Over")
-print("You've come to a lake. There is an island in the middle of the lake.")
-lake = input("Type 'wait' to wait for a boat. Type 'swim' to swim across.")
-if lake == "wait":
-    print("You cross lake!")
-else :
-    print("Attacked by trout. Game Over.")
-print("You arrive at the island unharmed. There is a house with 3 doors.")
-door = input("One red, one yellow and one blue. Which colour do you choose? ")
-if door == "red":
-    print("Burned by fire.Game Over.")
-elif door == "yellow":
-    print("You Win!")
-elif door == "blue" :
-    print("Eaten by beasts. Game Over.")
-else :
-    print("Game Over.")
+    print("Fall into a hole. Game Over.")
